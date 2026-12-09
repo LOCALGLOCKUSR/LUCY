@@ -1,0 +1,30 @@
+name: Wrong warning
+description: Lucy flagged a website, link or file by mistake.
+labels: [false-alarm]
+body:
+  - type: markdown
+    attributes:
+      value: Only share what you are comfortable making public. Do not paste personal links (account pages, private documents).
+  - type: input
+    id: site
+    attributes:
+      label: Website or domain
+      placeholder: example.com
+    validations:
+      required: true
+  - type: dropdown
+    id: warning
+    attributes:
+      label: Which warning?
+      options: [Scam site, Lookalike address, Tracker count, Fingerprinting, Privacy policy summary, Discord bot alert, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened, and why do you think it is wrong?
+  - type: input
+    id: version
+    attributes:
+      label: Browser and extension version
+      placeholder: Firefox 133, Lucy 0.4.1

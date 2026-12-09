@@ -1,0 +1,22 @@
+# What Lucy sends, and when
+
+The browser extension works on your device. Here is the **complete** list of what it sends to blckwall's servers.
+
+| What is sent | When | What it contains |
+|---|---|---|
+| List download | Automatically, every 12 hours | Nothing about you. The lists are signed by blckwall and checked by the extension. |
+| Scam check | When you open a site Lucy does not know | The first few characters of a hash of the site's name, never the address. The server answers with every matching entry and the extension decides locally. |
+| Privacy policy text | Only when you press “Analyse” | The text of the policy. Not the page you were on, nothing about you. |
+| Account link | When you link the extension to your blckwall account | A device token. |
+| Update check | Periodically | The extension's version number. |
+
+What is **never** sent: the addresses you visit, your history, the content of pages, cookies, what you type in forms.
+
+Scores and the history of the last 30 days stay in your browser. Settings → “Clear local data” erases them.
+
+## Discord bot
+- Reads messages only to check links and file names. Message content is not stored.
+- One exception, **off by default**: the deletion log. When a server admin turns it on, Lucy announces it to the server, and copies are deleted after 1 to 30 days.
+- `/privacy` explains all this inside Discord.
+
+The website [blckwall.tech](https://blckwall.tech) uses no trackers and loads nothing from third parties.
