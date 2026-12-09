@@ -6,9 +6,9 @@ The browser extension works on your device. Here is the **complete** list of wha
 |---|---|---|
 | List download | Automatically, every 12 hours | Nothing about you. The lists are signed by blckwall and checked by the extension. |
 | Scam check | When you open a site Lucy does not know | The first few characters of a hash of the site's name, never the address. The server answers with every matching entry and the extension decides locally. |
-| Privacy policy text | Only when you press “Analyse” | The text of the policy. Not the page you were on, nothing about you. |
-| Account link | When you link the extension to your blckwall account | A device token. |
-| Update check | Periodically | The extension's version number. |
+| Privacy policy text | Only when you press “Analyse” | The text of the policy and your display language. Not the page you were on, nothing about you. |
+| Account link | When you choose to link the extension to your blckwall account | The browser name (for example “Chrome extension”), then a device token. |
+| Update check | Periodically | Nothing: the extension only asks for the latest version number. |
 
 What is **never** sent: the addresses you visit, your history, the content of pages, cookies, what you type in forms.
 
