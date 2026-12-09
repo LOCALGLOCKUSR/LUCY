@@ -10,14 +10,19 @@ The browser extension works on your device. Here is the **complete** list of wha
 | Account link | When you choose to link the extension to your blckwall account | The browser name (for example “Chrome extension”), then a device token. |
 | Update check | Periodically | Nothing: the extension only asks for the latest version number. |
 | Announcements (news, maintenance) | Every 6 hours | Nothing: a signed list, shown once. |
-| Plan check | Every 6 hours, and when you open the Lucy popup | Linked: the device token. Not linked: nothing (it only asks whether paid features are locked). |
+| Plan check | Every 6 hours, and when you open the Lucy popup | Linked: the device token and the extension version. Not linked: nothing (it only asks whether paid features are locked). |
 
 What is **never** sent: the addresses you visit, your history, the content of pages, cookies, what you type in forms.
 
 Scores and the history of the last 30 days stay in your browser. In the full tool, Lucy can list a site's cookies (name, domain, lifetime) and delete them when you ask; cookie values are never shown or sent. Settings → “Clear local data” erases them.
 
+## Your account
+- If you connect Discord on the account page, Lucy asks only for your username and your list of servers (`identify`, `guilds`). The tokens are encrypted; the server list is read when you open the page, never stored.
+- Before any change to a server's Lucy settings, we check with Discord that you still have the "Manage server" permission.
+- Passkeys: only the public key is stored.
+
 ## Discord bot
-- Reads messages only to check links and file names. Message content is not stored.
+- Reads messages only to check links and file names. Message content is not stored; for the settings page it keeps the last 30 alerts as kind and time only.
 - One exception, **off by default**: the deletion log. When a server admin turns it on, Lucy announces it to the server, and copies are deleted after 1 to 30 days.
 - `/privacy` explains all this inside Discord.
 
