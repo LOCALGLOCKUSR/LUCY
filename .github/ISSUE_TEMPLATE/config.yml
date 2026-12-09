@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://blckwall.tech/contact/
+    about: Report vulnerabilities privately, not in a public issue.
+  - name: Discord server
+    url: https://discord.gg/NYY7gwRBSk
+    about: Questions and chat with the community.

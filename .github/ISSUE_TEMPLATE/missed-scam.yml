@@ -1,0 +1,19 @@
+name: Missed scam
+description: A scam website or link that Lucy did not flag.
+labels: [missed-scam]
+body:
+  - type: markdown
+    attributes:
+      value: Write the address without making it clickable, for example `scam-site[.]com`.
+  - type: input
+    id: site
+    attributes:
+      label: Address
+      placeholder: scam-site[.]com
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What does it try to do?
+      placeholder: Fake login page, fake gift, malware download…

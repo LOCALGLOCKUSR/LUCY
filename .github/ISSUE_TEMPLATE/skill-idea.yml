@@ -1,0 +1,19 @@
+name: Skill idea
+description: Something you would like Lucy to notice.
+labels: [skill-idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should Lucy notice, and what should she do?
+      placeholder: Warn me when a page asks for my ID card number.
+    validations:
+      required: true
+  - type: checkboxes
+    id: where
+    attributes:
+      label: Where?
+      options:
+        - label: Browser extension
+        - label: Discord server bot
+        - label: Discord user app
