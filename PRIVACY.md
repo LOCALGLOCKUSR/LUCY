@@ -6,9 +6,10 @@ The browser extension works on your device. Here is the **complete** list of wha
 |---|---|---|
 | List download | Automatically, every 12 hours | Nothing about you. The lists are signed by blckwall and checked by the extension. |
 | Scam check | When you open a site Lucy does not know | The first few characters of a hash of the site's name, never the address. The server answers with every matching entry and the extension decides locally. |
-| Privacy policy text | Only when you press “Analyse” | The text of the policy and your display language. Not the page you were on, nothing about you. |
+| Privacy policy text | Only when you press “Analyse” | The text of the policy and your display language, plus your device token if the extension is linked (to check your plan). Not the page you were on, nothing about your browsing. |
 | Account link | When you choose to link the extension to your blckwall account | The browser name (for example “Chrome extension”), then a device token. |
 | Update check | Periodically | Nothing: the extension only asks for the latest version number. |
+| Plan check | Every 6 hours | Linked: the device token. Not linked: nothing (it only asks whether paid features are locked). |
 
 What is **never** sent: the addresses you visit, your history, the content of pages, cookies, what you type in forms.
 
@@ -20,3 +21,5 @@ Scores and the history of the last 30 days stay in your browser. Settings → �
 - `/privacy` explains all this inside Discord.
 
 The website [blckwall.tech](https://blckwall.tech) uses no trackers and loads nothing from third parties.
+
+Payments are handled by Stripe: your card number never reaches blckwall.
