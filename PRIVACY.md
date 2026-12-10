@@ -8,11 +8,13 @@ The browser extension works on your device. Here is the **complete** list of wha
 | Scam check | When you open a site Lucy does not know | The first few characters of a hash of the site's name, never the address. The server answers with every matching entry and the extension decides locally. |
 | Privacy policy text | Only when you press “Analyse” | The text of the policy and your display language, plus your device token if the extension is linked (to check your plan). Not the page you were on, nothing about your browsing. |
 | Account link | When you choose to link the extension to your blckwall account | The browser name (for example “Chrome extension”), then a device token. |
-| Update check | Periodically | Nothing: the extension only asks for the latest version number. |
+| Update check | At most every 6 hours, or when you press “Check for updates” | Nothing: no cookie, no referrer, no identifier. The answer is signed by blckwall; an answer with a wrong signature is ignored. |
 | Announcements (news, maintenance) | Every 6 hours | Nothing: a signed list, shown once. |
 | Plan check | Every 6 hours, and when you open the Lucy popup | Linked: the device token and the extension version. Not linked: nothing (it only asks whether paid features are locked). |
 
 What is **never** sent: the addresses you visit, your history, the content of pages, cookies, what you type in forms.
+
+Lists, announcements and the update notice are kept signed on your device and checked again at every start: a copy altered on your computer is ignored.
 
 Scores and the history of the last 30 days stay in your browser. In the full tool, Lucy can list a site's cookies (name, domain, lifetime) and delete them when you ask; cookie values are never shown or sent. Settings → “Clear local data” erases them.
 
