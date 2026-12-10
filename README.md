@@ -2,7 +2,7 @@
 
 Lucy is a privacy companion. She sits in your browser and on your Discord servers, and tells you what a website collects and shares, before you hand anything over.
 
-> **Status: private beta.** The browser extension and the Discord bot are being tested. Store releases (Chrome Web Store, Edge Add-ons, Firefox Add-ons) come later. Follow the news on [blckwall.tech](https://blckwall.tech) or on our [Discord server](https://discord.gg/NYY7gwRBSk).
+> **Status: beta.** The browser extension and the Discord bot are being tested. Install Lucy from [blckwall.tech/install](https://blckwall.tech/install/): Firefox gets a build signed by Mozilla that updates itself; Chrome, Edge, Brave and Opera get an unlisted Chrome Web Store listing as soon as it is approved. Follow the news on [blckwall.tech](https://blckwall.tech) or on our [Discord server](https://discord.gg/NYY7gwRBSk).
 
 ## What Lucy does
 
@@ -30,4 +30,5 @@ Lucy will be extensible with **skills**: small, declarative rule files (no code)
 - A security problem: see [SECURITY.md](SECURITY.md). Please do not open a public issue.
 
 ---
-© blckwall. “Lucy” and the blckwall logo are trademarks of blckwall.
+© 2026 TACTICOOL (TCT), operator of blckwall.tech. All rights reserved: see [LICENSE](LICENSE).
+“blckwall”, “Lucy”, the blckwall logo and the Lucy mascot are trademarks: see [TRADEMARKS.md](TRADEMARKS.md).
